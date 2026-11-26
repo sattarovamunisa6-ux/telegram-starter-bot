@@ -223,4 +223,4 @@ export function registerCommands(bot) {
       "/tournaments - Turnirlar"
     );
   });
-      }
+}
